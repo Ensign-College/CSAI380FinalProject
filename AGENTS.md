@@ -56,7 +56,7 @@ Each student receives their own unique GCP project from Vocareum and creates the
   - `starter/dags/` — Airflow DAGs
   - `starter/app/` + `starter/Dockerfile` — the sample application students containerize
   - `starter/.github/workflows/` — GitHub Actions workflows (kept under `starter/` so they do not execute in this repo)
-- Placeholders students must replace are written as `<angle-brackets>` (e.g., `<your-namespace>`); TODOs students must implement are marked `# TODO(student):`.
+- Placeholders students must replace are written as `<angle-brackets>` (e.g., `<practice-namespace>` for the skill-practice namespace and `<project-namespace>` for the block-project namespace); TODOs students must implement are marked `# TODO(student):`.
 - When an exercise references a starter file, link it by repo-relative path so the reference can be verified.
 
 ## Security rules for starter content
