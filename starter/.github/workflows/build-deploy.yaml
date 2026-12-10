@@ -10,7 +10,7 @@ on:
 
 env:
   REGION: us-east1
-  STUDENT_NAMESPACE: <your-namespace>
+  STUDENT_NAMESPACE: <project-namespace>
   IMAGE_NAME: stedi
 
 jobs:
