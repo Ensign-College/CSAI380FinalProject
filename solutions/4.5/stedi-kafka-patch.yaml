@@ -10,7 +10,7 @@ spec:
         - name: stedi
           env:
             - name: KAFKA_BROKER
-              value: "kafka.<your-namespace>.svc.cluster.local:9092"
+              value: "kafka.<project-namespace>.svc.cluster.local:9092"
             - name: ENABLE_SIMULATION_MODE
               value: "true"
             # Solution to TODO(student): matches the topic created in step 3

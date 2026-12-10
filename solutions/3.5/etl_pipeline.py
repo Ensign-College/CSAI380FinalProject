@@ -4,7 +4,7 @@ from datetime import datetime
 
 from airflow.decorators import dag, task
 
-GCS_BUCKET = "<project-id>-<your-namespace>-etl"
+GCS_BUCKET = "<project-id>-<project-namespace>-etl"
 GCS_OBJECT = "country-codes-sample.csv"
 MYSQL_CONN_ID = "stedi_mysql"
 

@@ -54,9 +54,9 @@ terraform plan
 terraform apply            # outputs: namespace, artifact_registry_repo, etl_bucket
 gcloud auth configure-docker us-east1-docker.pkg.dev
 # push to main; the workflow builds and deploys
-kubectl get pods -n <your-namespace>
-kubectl describe deployment stedi -n <your-namespace>
-kubectl logs deployment/stedi -n <your-namespace>
+kubectl get pods -n <project-namespace>
+kubectl describe deployment stedi -n <project-namespace>
+kubectl logs deployment/stedi -n <project-namespace>
 ```
 
 ### Example Architecture v1 Mermaid diagram

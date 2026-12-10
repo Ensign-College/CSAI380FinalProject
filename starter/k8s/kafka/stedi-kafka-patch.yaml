@@ -3,7 +3,7 @@
 # risk events to. Simulator reference:
 #   https://github.com/STEDI-Balance/stedi-web#simulator-demo-data
 # Apply with:
-#   kubectl patch deployment stedi -n <your-namespace> --patch-file stedi-kafka-patch.yaml
+#   kubectl patch deployment stedi -n <project-namespace> --patch-file stedi-kafka-patch.yaml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -16,7 +16,7 @@ spec:
           env:
             # Bitnami chart service DNS: <release>.<namespace>.svc.cluster.local:9092
             - name: KAFKA_BROKER
-              value: "kafka.<your-namespace>.svc.cluster.local:9092"
+              value: "kafka.<project-namespace>.svc.cluster.local:9092"
             # Allows starting the simulator from the timer page or POST /simulation
             - name: ENABLE_SIMULATION_MODE
               value: "true"

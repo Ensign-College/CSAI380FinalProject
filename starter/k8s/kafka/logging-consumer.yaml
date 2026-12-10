@@ -4,7 +4,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: risk-logging-consumer
-  namespace: <your-namespace>
+  namespace: <project-namespace>
 spec:
   replicas: 1
   selector:
@@ -21,7 +21,7 @@ spec:
           command:
             - kafka-console-consumer.sh
             - --bootstrap-server
-            - kafka.<your-namespace>.svc.cluster.local:9092
+            - kafka.<project-namespace>.svc.cluster.local:9092
             - --topic
             - <your-topic>
             - --group

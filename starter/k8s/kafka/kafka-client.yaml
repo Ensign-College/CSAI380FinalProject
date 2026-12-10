@@ -1,11 +1,11 @@
 # Utility pod with the Kafka CLI scripts (kafka-console-producer.sh /
 # kafka-console-consumer.sh) — week 4. Exec in with:
-#   kubectl exec -it kafka-client -n <your-namespace> -- bash
+#   kubectl exec -it kafka-client -n <project-namespace> -- bash
 apiVersion: v1
 kind: Pod
 metadata:
   name: kafka-client
-  namespace: <your-namespace>
+  namespace: <project-namespace>
 spec:
   restartPolicy: Never
   containers:

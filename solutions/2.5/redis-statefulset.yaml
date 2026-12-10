@@ -3,7 +3,7 @@ apiVersion: apps/v1
 kind: StatefulSet
 metadata:
   name: redis-stedi
-  namespace: <your-namespace>
+  namespace: <project-namespace>
 spec:
   serviceName: redis-stedi
   replicas: 1

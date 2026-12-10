@@ -1,7 +1,7 @@
 # MySQL sink consumer — week 5. Scale with:
-#   kubectl scale deployment mysql-sink-consumer -n <your-namespace> --replicas=3
+#   kubectl scale deployment mysql-sink-consumer -n <project-namespace> --replicas=3
 # First create the script ConfigMap:
-#   kubectl create configmap mysql-sink-script -n <your-namespace> \
+#   kubectl create configmap mysql-sink-script -n <project-namespace> \
 #     --from-file=starter/app/mysql_sink_consumer.py
 # ⚠️ Teaching shortcut: pip install at container start. Real deployments bake
 # dependencies into the image.
@@ -9,7 +9,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: mysql-sink-consumer
-  namespace: <your-namespace>
+  namespace: <project-namespace>
 spec:
   replicas: 1
   selector:
@@ -29,13 +29,13 @@ spec:
               python /app/mysql_sink_consumer.py
           env:
             - name: KAFKA_BROKER
-              value: "kafka.<your-namespace>.svc.cluster.local:9092"
+              value: "kafka.<project-namespace>.svc.cluster.local:9092"
             - name: KAFKA_TOPIC
               value: "<your-topic>"
             - name: CONSUMER_GROUP
               value: "mysql-sink"
             - name: MYSQL_HOST
-              value: "mysql-0.mysql.<your-namespace>.svc.cluster.local"
+              value: "mysql-0.mysql.<project-namespace>.svc.cluster.local"
             - name: MYSQL_DATABASE
               value: "stedi"
             - name: MYSQL_USER
