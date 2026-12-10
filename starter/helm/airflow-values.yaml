@@ -2,7 +2,7 @@
 # Install:
 #   helm repo add apache-airflow https://airflow.apache.org
 #   helm upgrade --install airflow apache-airflow/airflow \
-#     -n <your-namespace> -f starter/helm/airflow-values.yaml
+#     -n <project-namespace> -f starter/helm/airflow-values.yaml
 
 executor: LocalExecutor
 

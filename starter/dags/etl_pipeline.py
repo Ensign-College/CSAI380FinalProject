@@ -8,7 +8,7 @@ from datetime import datetime
 
 from airflow.decorators import dag, task
 
-GCS_BUCKET = "<project-id>-<your-namespace>-etl"   # Terraform output: etl_bucket
+GCS_BUCKET = "<project-id>-<project-namespace>-etl"   # Terraform output: etl_bucket
 GCS_OBJECT = "country-codes-sample.csv"
 MYSQL_CONN_ID = "stedi_mysql"                      # define in Airflow UI: Admin > Connections
 
